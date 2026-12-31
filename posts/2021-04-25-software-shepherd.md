@@ -53,3 +53,5 @@ Finally, Jesus calls himself the [good shepherd](https://www.biblegateway.com/pa
 ## Conclusion
 
 I made a fun title to be unique and remind myself how to work together with others, making sure to capture the complexities of both software and people.
+
+As software becomes more autonomous, perhaps the value of a software developer will be measured less by how much code they write and more by how well they guide the systems that write it.
