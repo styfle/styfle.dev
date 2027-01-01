@@ -2,11 +2,19 @@
 slug: 'fahrenheit-is-superior-to-celsius'
 title: 'Fahrenheit is superior to Celsius'
 date: '2027-01-01T05:01:00.000Z'
+ogImage:
+  src: '/images/blog/fahrenheit-is-superior-to-celsius.png'
+  width: 1774
+  height: 887
 ---
 
-Can I say something without people getting mad? I think [Fahrenheit is superior to Celsius](https://x.com/styfle/status/1106202655431503873) when it comes to weather or thermostat temperatures.
+Can I say something without people getting mad?
 
-Let me stop you right there before you say I'm biased because I live in the US and hate the metric system. On the contrary, I think the metric system is great and I try to use SI units when it makes sense, which is most of the time. I would be in favor of the US switching to metric, except in this one case.
+I think [Fahrenheit is superior to Celsius](https://x.com/styfle/status/1106202655431503873) when it comes to weather or thermostat temperatures.
+
+Let me stop you right there before you say I'm biased because I live in the US.
+
+I actually think the metric system is great and I try to use SI units when it makes sense, which is most of the time. I would be in favor of the US switching to metric, except in this one case.
 
 Let me see if I can convince you.
 
